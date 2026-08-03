@@ -1,0 +1,856 @@
+/* ===================================================
+   Portfolio Website
+   Author: Bilal Asghar
+   Version: 1.0
+=================================================== */
+
+/* ---------- Google Font Variables ---------- */
+
+:root {
+
+    --primary-color: #2563EB;
+    --secondary-color: #7C3AED;
+    --accent-color: #06B6D4;
+
+    --background-color: #0F172A;
+
+    --card-color: #1E293B;
+
+    --text-color: #FFFFFF;
+
+    --paragraph-color: #CBD5E1;
+
+    --border-color: #334155;
+
+    --transition: all .3s ease;
+
+}
+
+/* ---------- Reset ---------- */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* ---------- Smooth Scroll ---------- */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ---------- Body ---------- */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--background-color);
+
+    color:var(--text-color);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+/* ---------- Headings ---------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-family:'Poppins',sans-serif;
+
+    font-weight:700;
+
+    color:var(--text-color);
+
+}
+
+/* ---------- Paragraph ---------- */
+
+p{
+
+    color:var(--paragraph-color);
+
+    font-size:1rem;
+
+}
+
+/* ---------- Links ---------- */
+
+a{
+
+    text-decoration:none;
+
+    transition:var(--transition);
+
+}
+
+a:hover{
+
+    color:var(--accent-color);
+
+}
+
+/* ---------- Images ---------- */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ---------- Section ---------- */
+
+section{
+
+    padding:80px 0;
+
+}
+
+/* ---------- Container ---------- */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-primary-custom{
+
+    background:var(--primary-color);
+
+    color:#fff;
+
+    border:none;
+
+    padding:12px 30px;
+
+    border-radius:8px;
+
+    transition:var(--transition);
+
+}
+
+.btn-primary-custom:hover{
+
+    background:var(--secondary-color);
+
+}
+
+/* ---------- Section Title ---------- */
+
+.section-title{
+
+    font-size:2.3rem;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.section-subtitle{
+
+    text-align:center;
+
+    color:var(--paragraph-color);
+
+    margin-bottom:40px;
+
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.custom-navbar{
+
+    background:rgba(15,23,42,.90);
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid var(--border-color);
+
+}
+
+.navbar-brand{
+
+    color:white !important;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1.4rem;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+    transition:var(--transition);
+
+}
+
+.nav-link:hover{
+
+    color:var(--accent-color) !important;
+
+}
+
+
+/* ===========================
+        Hero Section
+=========================== */
+
+.hero-tag{
+
+    color:var(--accent-color);
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+.hero-title{
+
+    font-size:4rem;
+
+    margin-bottom:15px;
+
+}
+
+.hero-subtitle{
+
+    color:var(--primary-color);
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
+}
+
+.hero-description{
+
+    font-size:1.1rem;
+
+    max-width:550px;
+
+    margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+    margin-top:20px;
+
+}
+
+.hero-image{
+
+    width:380px;
+
+    border-radius:50%;
+
+    border:6px solid var(--primary-color);
+
+    box-shadow:0 0 40px rgba(37,99,235,.35);
+
+}
+
+#home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-top:80px;
+
+    padding-bottom:40px;
+
+}
+
+/* ===========================
+        About Section
+=========================== */
+
+.about-heading{
+
+    font-size:2rem;
+
+    margin-bottom:20px;
+
+}
+
+.about-card{
+
+    background:var(--card-color);
+
+    padding:30px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    height:100%;
+
+    transition:var(--transition);
+
+}
+
+.about-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:var(--primary-color);
+
+}
+
+.about-card i{
+
+    font-size:2rem;
+
+    color:var(--accent-color);
+
+    margin-bottom:20px;
+
+}
+
+.about-card h5{
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   About Highlights
+=========================== */
+
+.about-highlight{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:var(--card-color);
+
+    padding:22px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid var(--border-color);
+
+    transition:var(--transition);
+
+}
+
+.about-highlight:hover{
+
+    transform:translateX(8px);
+
+    border-color:var(--primary-color);
+
+}
+
+.about-highlight i{
+
+    font-size:2rem;
+
+    color:var(--accent-color);
+
+    min-width:40px;
+
+}
+
+.about-highlight h5{
+
+    margin-bottom:5px;
+
+}
+
+.about-highlight p{
+
+    margin:0;
+
+}
+
+
+/* ===========================
+   Skills Section
+=========================== */
+
+.skill-card{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:18px;
+
+    padding:35px 20px;
+
+    text-align:center;
+
+    transition:var(--transition);
+
+    height:100%;
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 10px 25px rgba(37,99,235,.20);
+
+}
+
+.skill-card i{
+
+    font-size:3rem;
+
+    color:var(--accent-color);
+
+    margin-bottom:20px;
+
+}
+
+.skill-card h5{
+
+    margin:0;
+
+}
+
+/* ===========================
+   Projects Section
+=========================== */
+
+.project-card{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    height:100%;
+
+    transition:var(--transition);
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.18);
+
+}
+
+.project-card h3{
+
+    margin-bottom:20px;
+
+}
+
+.project-card p{
+
+    margin-bottom:25px;
+
+}
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+.tech-stack span{
+
+    background:rgba(37,99,235,.15);
+
+    color:var(--accent-color);
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    font-size:.9rem;
+
+    border:1px solid rgba(37,99,235,.35);
+
+}
+
+.project-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+/* ===========================
+   Resume Section
+=========================== */
+
+.resume-box{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:20px;
+
+    padding:60px;
+
+    text-align:center;
+
+}
+
+.resume-box h3{
+
+    margin-bottom:20px;
+
+}
+
+.resume-box p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+}
+
+.resume-actions{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:45px;
+
+}
+
+.resume-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+    text-align:left;
+
+}
+
+.resume-features div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:rgba(255,255,255,.03);
+
+    padding:22px;
+
+    border-radius:10px;
+
+    border:1px solid var(--border-color);
+
+    transition:var(--transition);
+
+}
+
+.resume-features i{
+
+    color:var(--accent-color);
+
+    font-size:1.2rem;
+
+    min-width:24px;
+
+}
+
+.resume-features div:hover{
+
+    transform:translateY(-4px);
+
+    border-color:var(--primary-color);
+
+}
+
+/* ===========================
+   Contact Section
+=========================== */
+
+.contact-card{
+
+    display:block;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:20px;
+
+    padding:40px 20px;
+
+    color:#fff;
+
+    transition:var(--transition);
+
+    height:100%;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 18px 40px rgba(37,99,235,.25);
+
+    color:#fff;
+
+}
+
+.contact-card i{
+
+    font-size:3rem;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+
+    color:var(--accent-color);
+
+}
+
+.contact-card:hover i{
+
+    transform:scale(1.15);
+
+}
+
+.contact-card h5{
+
+    margin-bottom:12px;
+
+}
+
+.contact-card p{
+
+    margin:0;
+
+    font-size:.9rem;
+
+    color:#bfc8da;
+
+}
+
+
+/* ===========================
+   Contact Footer
+=========================== */
+
+.contact-footer{
+
+    margin-top:70px;
+
+    text-align:center;
+
+}
+
+.contact-footer h4{
+
+    margin-bottom:15px;
+
+}
+
+.contact-footer p{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.footer{
+
+    margin-top:120px;
+
+    padding:70px 0 25px;
+
+    background:#0d1426;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer h3,
+.footer h5{
+
+    margin-bottom:20px;
+
+}
+
+.footer-text{
+
+    max-width:420px;
+
+    color:#bfc8da;
+
+}
+
+.footer-links{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer-links li{
+
+    margin-bottom:12px;
+
+}
+
+.footer-links a{
+
+    color:#bfc8da;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:var(--accent-color);
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+.footer-social a{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--card-color);
+
+    color:var(--accent-color);
+
+    text-decoration:none;
+
+    font-size:1.2rem;
+
+    transition:.3s;
+
+}
+
+.footer-social a:hover{
+
+    transform:translateY(-5px);
+
+    background:var(--primary-color);
+
+    color:#fff;
+
+}
+
+.footer hr{
+
+    margin:45px 0 25px;
+
+    border-color:rgba(255,255,255,.08);
+
+}
+
+.footer-bottom{
+
+    text-align:center;
+
+}
+
+.footer-bottom p{
+
+    margin:0;
+
+    color:#9ca3af;
+
+    font-size:.9rem;
+
+}
