@@ -191,6 +191,8 @@ section{
 
     border-bottom:1px solid var(--border-color);
 
+    padding: 10px 0;
+
 }
 
 .navbar-brand{
@@ -853,4 +855,235 @@ section{
 
     font-size:.9rem;
 
+}
+
+/* ====================================
+   Responsive Design
+==================================== */
+
+@media (max-width: 992px){
+    /* ===========================
+    Tablet Responsive
+    =========================== */
+
+    .hero-title{
+
+        font-size:3.2rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero-image{
+
+        width:300px;
+
+    }
+
+    #home{
+
+        min-height:auto;
+
+        padding-top:140px;
+
+        padding-bottom:80px;
+
+    }
+
+    .resume-features{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .footer{
+
+        text-align:center;
+
+    }
+
+    .footer-text{
+
+        max-width:100%;
+
+    }
+
+    .footer-social{
+
+        justify-content:center;
+
+    }   
+}
+
+@media (max-width: 768px){
+    /* ===========================
+    Mobile Responsive
+    =========================== */
+
+    .custom-navbar{
+
+        padding-left:15px;
+
+        padding-right:15px;
+
+    }
+
+    section{
+
+        padding:60px 0;
+
+    }
+
+    .hero-title{
+
+        font-size:2.6rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:1.5rem;
+
+    }
+
+    .hero-description{
+
+        font-size:1rem;
+
+    }
+
+    .hero-buttons{
+
+        display:flex;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:15px;
+
+    }
+
+    .hero-image{
+
+        width:240px;
+
+        margin:25px auto 0;
+
+    }
+
+    #home{
+
+        text-align:center;
+
+    }
+
+    .about-heading{
+
+        text-align:center;
+
+    }
+
+    .resume-box{
+
+        padding:40px 25px;
+
+    }
+
+    .resume-features{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .footer{
+
+        text-align:center;
+
+    }
+
+    .footer-social{
+
+        justify-content:center;
+
+    }
+}
+
+@media (max-width: 576px){
+    /* ===========================
+    Small Mobile
+    =========================== */
+    .custom-navbar{
+
+        padding: 10px 0;
+
+    }
+
+    .hero-title{
+
+        font-size:2.2rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:1.3rem;
+
+    }
+
+    .hero-image{
+
+        width:200px;
+
+    }
+
+    .section-title{
+
+        font-size:1.8rem;
+
+    }
+
+    .resume-actions{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        max-width:260px;
+
+    }
+
+    .contact-card{
+
+        padding:30px 15px;
+
+    }
+
+    .skill-card{
+
+        padding:30px 15px;
+
+    }
+
+    .project-card{
+
+        padding:25px;
+
+    }
 }
