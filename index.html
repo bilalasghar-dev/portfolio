@@ -1,1085 +1,173 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-    <!-- Required Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO -->
-    <title>Bilal Asghar | Python Backend Developer</title>
-    <meta name="description"
-        content="Portfolio of Bilal Asghar - Python Backend Developer specializing in Flask, REST APIs, SQL, and Backend Development.">
-
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bilal Asghar is a Python Backend Developer building Flask web applications, REST APIs, and database-backed systems with SQLAlchemy and relational databases.">
+  <meta name="author" content="Bilal Asghar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bilalasghar-dev.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bilalasghar-dev.github.io/portfolio/">
+  <meta property="og:title" content="Bilal Asghar | Python Backend Developer">
+  <meta property="og:description" content="Python Backend Developer building Flask web applications, REST APIs, and database-backed systems.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bilal Asghar | Python Backend Developer">
+  <meta name="twitter:description" content="Python Backend Developer building Flask web applications, REST APIs, and database-backed systems.">
+  <title>Bilal Asghar | Python Backend Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mobile-nav.css">
+  <link rel="stylesheet" href="css/project-card-refinement.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bilal Asghar","url":"https://bilalasghar-dev.github.io/portfolio/","jobTitle":"Python Backend Developer","email":"mailto:bilalasghar.dw@gmail.com","sameAs":["https://github.com/bilalasghar-dev","https://linkedin.com/in/bilalasghar-dev"],"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Central Punjab"},"knowsAbout":["Python","Flask","REST APIs","SQLAlchemy","PostgreSQL","SQLite"]}</script>
 </head>
-
 <body>
-
-
-    <!-- ===========================
-            Navbar
-    ============================ -->
-
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
-
-            <div class="container">
-
-                <a class="navbar-brand fw-bold" href="#home">
-
-                    Bilal Asghar
-
-                </a>
-
-                <button class="navbar-toggler"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#navbarNav">
-
-                    <span class="navbar-toggler-icon"></span>
-
-                </button>
-
-                <div class="collapse navbar-collapse"
-
-                    id="navbarNav">
-
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#home">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">About</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">Skills</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projects">Projects</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#resume">Resume</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </nav>
-    </header>
-
-
-    <!-- ===========================
-            Hero Section
-    ============================ -->
-
-    <section id="home">
-
-        <div class="container">
-
-            <div class="row align-items-center min-vh-100">
-
-                <!-- Left Side -->
-
-                <div class="col-lg-6">
-
-                    <p class="hero-tag">
-                        👋 Hello, I'm
-                    </p>
-
-                    <h1 class="hero-title">
-
-                        Bilal Asghar
-
-                    </h1>
-
-                    <h2 class="hero-subtitle">
-
-                        Python Backend Developer
-
-                    </h2>
-
-                    <p class="hero-description">
-
-                        I build clean, scalable and maintainable backend
-                        applications using Python, Flask, SQL and REST APIs.
-
-                        Passionate about software engineering, problem solving,
-                        and building real-world applications.
-
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="#projects"
-                        class="btn btn-primary-custom">
-
-                            View Projects
-
-                        </a>
-
-                        <a href="#contact"
-                        class="btn btn-outline-light ms-3">
-
-                            Contact Me
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <!-- Right Side -->
-
-                <div class="col-lg-6 text-center">
-
-                    <img
-
-                        src="images/profile.png"
-
-                        alt="Bilal Asghar"
-
-                        class="hero-image">
-
-                </div>
-
-            </div>
-
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home" aria-label="Bilal Asghar home">Bilal Asghar</a>
+        <button class="navbar-toggler" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primary-menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
         </div>
+      </div>
+    </nav>
+  </header>
 
+  <main id="main-content">
+    <section id="home" class="hero-section" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="eyebrow">Backend Web Applications • APIs • Databases</p>
+            <h1 id="hero-title">Bilal Asghar</h1>
+            <p class="hero-role">Python Backend Developer</p>
+            <p class="hero-copy">I build maintainable backend web applications using Python, Flask, REST APIs, SQLAlchemy, and relational databases.</p>
+            <div class="cta-group" aria-label="Portfolio actions">
+              <a class="button button-primary" href="#projects">View backend projects</a>
+              <a class="button button-secondary" href="assets/resume/Bilal_Asghar_Python_Backend_Developer_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+              <a class="button button-text" href="#contact">Contact me</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <img class="profile-image" src="images/profile.png" alt="Bilal Asghar, Python Backend Developer" width="380" height="380">
+          </div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- ===========================
-            About Section
-    ============================ -->
-
-    <section id="about">
-
-        <div class="container">
-
-            <!-- Section Heading -->
-
-            <h2 class="section-title">
-
-                Professional Profile
-
-            </h2>
-
-            <p class="section-subtitle">
-
-                Passionate about backend development, clean architecture and building scalable software.
-
-            </p>
-
-            <div class="row align-items-center">
-
-                <!-- Left Column -->
-
-                <div class="col-lg-5">
-
-                    <div class="about-highlight">
-
-                        <i class="fas fa-user-graduate"></i>
-
-                        <div>
-
-                            <h5>Education</h5>
-
-                            <p>Master's in Information Technology</p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="about-highlight">
-
-                        <i class="fas fa-laptop-code"></i>
-
-                        <div>
-
-                            <h5>Internship</h5>
-
-                            <p>Backend Software Engineering (HawksTech)</p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="about-highlight">
-
-                        <i class="fas fa-chalkboard-teacher"></i>
-
-                        <div>
-
-                            <h5>Experience</h5>
-
-                            <p>9+ Years Teaching & Leadership Experience</p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="about-highlight">
-
-                        <i class="fas fa-code"></i>
-
-                        <div>
-
-                            <h5>Technical Stack</h5>
-
-                            <p>Python • Flask • SQLAlchemy • PostgreSQL</p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Right Column -->
-
-                <div class="col-lg-7">
-
-                    <h3 class="about-heading">
-
-                        Python Backend Developer
-
-                    </h3>
-
-                    <p>
-
-                        I am a Python Backend Developer with a Master's degree in Information Technology and practical software engineering experience through a backend internship. My primary focus is developing scalable backend applications using Python, Flask, SQL, REST APIs, and clean architecture principles.
-
-                    </p>
-
-                    <p>
-
-                        Alongside software development, my teaching experience has strengthened my communication, leadership, mentoring, and problem-solving skills, enabling me to work effectively within development teams.
-
-                    </p>
-
-                </div>
-
-            </div>
-
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Professional profile</p>
+          <h2 id="about-title">Backend-focused software development</h2>
         </div>
-
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <div class="surface about-copy">
+              <p>Python Backend Developer with a Master of Science in Information Technology and practical software-development experience through a backend internship. I build Flask and database-backed applications with a focus on clear architecture, authentication, and reliable workflows.</p>
+              <p>My teaching and subject-coordination experience strengthens my technical communication, structured problem solving, and ability to explain complex concepts clearly in collaborative environments.</p>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <ul class="profile-list" aria-label="Professional highlights">
+              <li><strong>Education</strong><span>MSIT, University of Central Punjab</span></li>
+              <li><strong>Backend focus</strong><span>Python, Flask, REST APIs, SQLAlchemy</span></li>
+              <li><strong>Databases</strong><span>PostgreSQL, SQLite, SQL, Alembic</span></li>
+              <li><strong>Current target</strong><span>Junior Python Backend Developer roles</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- ===========================
-            Skills Section
-    ============================ -->
-
-    <section id="skills">
-
-        <div class="container">
-
-            <h2 class="section-title">
-
-                Technical Skills
-
-            </h2>
-
-            <p class="section-subtitle">
-
-                Technologies I use to build modern backend applications.
-
-            </p>
-
-            <div class="row g-4">
-
-                <!-- Python -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-python"></i>
-
-                        <h5>Python</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- Flask -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fas fa-flask"></i>
-
-                        <h5>Flask</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- SQLAlchemy -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fas fa-database"></i>
-
-                        <h5>SQLAlchemy</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- REST API -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fas fa-server"></i>
-
-                        <h5>REST APIs</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- PostgreSQL -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fas fa-database"></i>
-
-                        <h5>PostgreSQL</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- SQLite -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fas fa-table"></i>
-
-                        <h5>SQLite</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- Git -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-git-alt"></i>
-
-                        <h5>Git</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- GitHub -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-github"></i>
-
-                        <h5>GitHub</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- HTML -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-html5"></i>
-
-                        <h5>HTML5</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- CSS -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-css3-alt"></i>
-
-                        <h5>CSS3</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- Bootstrap -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-bootstrap"></i>
-
-                        <h5>Bootstrap</h5>
-
-                    </div>
-
-                </div>
-
-                <!-- JavaScript -->
-
-                <div class="col-lg-3 col-md-4 col-6">
-
-                    <div class="skill-card">
-
-                        <i class="fa-brands fa-js"></i>
-
-                        <h5>JavaScript</h5>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section id="skills" class="section-muted" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Technical stack</p>
+          <h2 id="skills-title">Tools for backend applications</h2>
+          <p>Core technologies used across my backend projects and development work.</p>
         </div>
-
+        <div class="row g-3">
+          <div class="col-md-6 col-xl-3"><article class="skill-group"><h3>Backend</h3><p>Python, Flask, REST APIs, SQLAlchemy, Flask-WTF, Jinja2</p></article></div>
+          <div class="col-md-6 col-xl-3"><article class="skill-group"><h3>Databases</h3><p>PostgreSQL, SQLite, SQL, Alembic database migrations</p></article></div>
+          <div class="col-md-6 col-xl-3"><article class="skill-group"><h3>Backend engineering</h3><p>Authentication, authorization, role-based access control, CRUD, testing, debugging</p></article></div>
+          <div class="col-md-6 col-xl-3"><article class="skill-group"><h3>Tools & web</h3><p>Git, GitHub, HTML, CSS, Bootstrap, JavaScript basics</p></article></div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- ===========================
-            Projects Section
-    ============================ -->
-
-    <section id="projects">
-
-        <div class="container">
-
-            <h2 class="section-title">
-                Featured Projects
-            </h2>
-
-            <p class="section-subtitle">
-                A selection of projects demonstrating my backend development skills,
-                problem-solving approach and continuous learning journey.
-            </p>
-
-            <div class="row g-4">
-
-                <!-- Project 1 -->
-
-                <div class="col-lg-6">
-
-                    <div class="project-card">
-
-                        <div class="project-content">
-
-                            <h3>Future Falcon</h3>
-
-                            <p>
-
-                                Professional cryptocurrency futures trading bot
-                                developed using Python with modular architecture,
-                                market analysis and automation.
-
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Python</span>
-
-                                <span>CCXT</span>
-
-                                <span>SQLite</span>
-
-                                <span>Git</span>
-
-                            </div>
-
-                            <div class="project-buttons">
-
-                                <a href="https://github.com/bilalasghar-dev/future-falcon"
-
-                                target="_blank"
-
-                                class="btn btn-primary-custom">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Project 2 -->
-
-                <div class="col-lg-6">
-
-                    <div class="project-card">
-
-                        <div class="project-content">
-
-                            <h3>Flask Blog</h3>
-
-                            <p>
-
-                                Modern blog application built while learning Flask,
-                                including authentication, forms, SQLAlchemy and
-                                responsive design.
-
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Python</span>
-
-                                <span>Flask</span>
-
-                                <span>SQLAlchemy</span>
-
-                                <span>Bootstrap</span>
-
-                            </div>
-
-                            <div class="project-buttons">
-
-                                <a href="https://github.com/bilalasghar-dev/blog"
-
-                                target="_blank"
-
-                                class="btn btn-primary-custom">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Project 3 -->
-
-                <div class="col-lg-6">
-
-                    <div class="project-card">
-
-                        <div class="project-content">
-
-                            <h3>Portfolio Website</h3>
-
-                            <p>
-
-                                Personal portfolio website designed from scratch
-                                using modern HTML, CSS, Bootstrap and JavaScript.
-
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>HTML5</span>
-
-                                <span>CSS3</span>
-
-                                <span>Bootstrap</span>
-
-                                <span>JavaScript</span>
-
-                            </div>
-
-                            <div class="project-buttons">
-
-                                <a href="https://github.com/bilalasghar-dev/portfolio"
-
-                                target="_blank"
-
-                                class="btn btn-primary-custom">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Project 4 -->
-
-                <div class="col-lg-6">
-
-                    <div class="project-card">
-
-                        <div class="project-content">
-
-                            <h3>Smart School Live</h3>
-
-                            <p>
-
-                                Contributed to the development of an educational ERP
-                                platform during a backend software engineering internship
-                                using Elixir and Phoenix Framework.
-
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Elixir</span>
-
-                                <span>Phoenix</span>
-
-                                <span>PostgreSQL</span>
-
-                                <span>Git</span>
-
-                            </div>
-
-                            <div class="project-buttons">
-
-                                <a href="https://github.com/bilalasghar-dev/smart_school_live"
-
-                                target="_blank"
-
-                                class="btn btn-primary-custom">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Professional experience</p>
+          <h2 id="experience-title">Software Development Experience</h2>
         </div>
-
+        <article class="experience-card feature-experience">
+          <div class="experience-meta"><span>May 2025 – Jul 2025</span><span>HawksTech</span></div>
+          <h3>Software Engineering Intern (Backend)</h3>
+          <ul>
+            <li>Contributed to backend development in Elixir and Phoenix for the PetalCore project</li>
+            <li>Worked with relational databases and SQL queries while supporting backend feature implementation</li>
+            <li>Participated in testing, debugging, bug fixing, and Git-based workflows with senior developers</li>
+          </ul>
+        </article>
+        <article class="experience-card secondary-experience">
+          <div><h3>Additional Professional Experience</h3><p><strong>Computer Lecturer & Subject Coordinator</strong> · Army Public School & College, Chunian Cantt · 2022 – Present</p></div>
+          <p>Technical instruction, subject coordination, and student problem solving reinforce communication and responsibility in technical work.</p>
+        </article>
+      </div>
     </section>
 
-
-    <!-- ===========================
-            Resume Section
-    ============================ -->
-
-    <section id="resume">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            Professional Resume
-        </h2>
-
-        <p class="section-subtitle">
-            Download my latest ATS-friendly resume or preview my professional profile.
-        </p>
-
-        <div class="resume-box">
-
-            <h3>
-
-                Ready to Learn More?
-
-            </h3>
-
-            <p>
-
-                My resume highlights my technical skills, backend internship,
-                academic background, real-world projects and career journey
-                toward becoming a Python Backend Developer.
-
-            </p>
-
-            <div class="resume-actions">
-
-                <a href="assets/resume/resume.pdf"
-
-                    download
-
-                    class="btn btn-primary-custom">
-
-                    <i class="fas fa-download"></i>
-
-                    Download Resume
-
-                </a>
-
-                <a href="assets/resume/resume.pdf"
-
-                    target="_blank"
-
-                    class="btn btn-outline-light">
-
-                    <i class="fas fa-eye"></i>
-
-                    View Resume
-
-                </a>
-
-            </div>
-
-            <div class="resume-features">
-
-                <div>
-                    <i class="fas fa-user-graduate"></i>
-                    Master's in Information Technology
-                </div>
-
-                <div>
-                    <i class="fab fa-python"></i>
-                    Python Backend Developer
-                </div>
-
-                <div>
-                    <i class="fas fa-laptop-code"></i>
-                    Backend Engineering Internship
-                </div>
-
-                <div>
-                    <i class="fas fa-fire"></i>
-                    Flask
-                </div>
-
-                <div>
-                    <i class="fas fa-database"></i>
-                    SQLAlchemy
-                </div>
-
-                <div>
-                    <i class="fas fa-globe"></i>
-                    REST APIs
-                </div>
-
-            </div>
-
+    <section id="projects" class="section-muted" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Backend projects</h2>
+          <p>Flask and database-backed applications that demonstrate practical backend implementation.</p>
         </div>
-
-    </div>
-
-</section>
-
-
-    <!-- ===========================
-            Contact Section
-    ============================ -->
-
-    <section id="contact">
-
-        <div class="container">
-
-            <h2 class="section-title">
-
-                Let's Build Something Great Together
-
-            </h2>
-
-            <p class="section-subtitle">
-
-                Currently available for Junior Python Backend Developer opportunities.
-                Feel free to reach out for full-time roles, freelance projects or collaborations.
-
-            </p>
-
-            <div class="row g-4">
-
-                <!-- Email -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <a href="mailto:bilalasghar.dw@gmail.com" class="contact-card">
-
-                        <i class="fas fa-envelope"></i>
-
-                        <h5>Email</h5>
-
-                        <p>
-
-                            Click to Send
-
-                        </p>
-
-                    </a>
-
-                </div>
-
-                <!-- WhatsApp -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <a href="https://wa.me/923217675038"
-
-                        target="_blank"
-
-                        class="contact-card">
-
-                        <i class="fa-brands fa-whatsapp"></i>
-
-                        <h5>WhatsApp</h5>
-
-                        <p>
-
-                            Start a Chat
-
-                        </p>
-
-                    </a>
-
-                </div>
-
-                <!-- LinkedIn -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <a
-
-                        href="https://linkedin.com/in/bilalasghar-dev"
-
-                        target="_blank"
-
-                        class="contact-card">
-
-                        <i class="fa-brands fa-linkedin"></i>
-
-                        <h5>LinkedIn</h5>
-
-                        <p>
-
-                            View Profile
-
-                        </p>
-
-                    </a>
-
-                </div>
-
-                <!-- GitHub -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <a
-
-                        href="https://github.com/bilalasghar-dev"
-
-                        target="_blank"
-
-                        class="contact-card">
-
-                        <i class="fa-brands fa-github"></i>
-
-                        <h5>GitHub</h5>
-
-                        <p>
-
-                            Explore Projects
-
-                        </p>
-
-                    </a>
-
-                </div>
-
-            </div>
-
+        <div class="row g-4">
+          <div class="col-lg-6"><article class="project-card"><div class="card-topline">Featured backend project</div><h3>Flask Blog Application</h3><p>A modular Flask web application with database-backed content and reusable application components.</p><ul><li>Uses Blueprints, SQLAlchemy models, Jinja2 templates, and environment-based configuration</li><li>Implements authentication, Flask-WTF validation, and Alembic database migrations</li><li>Includes asynchronous email processing with Python threading and application context handling</li><li>Applies error handling, testing, and refactoring for maintainability</li></ul><div class="tag-list"><span>Python</span><span>Flask</span><span>SQLAlchemy</span><span>Alembic</span><span>Flask-WTF</span><span>Jinja2</span></div><a class="button button-primary" href="https://github.com/bilalasghar-dev/blog" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a></article></div>
+          <div class="col-lg-6"><article class="project-card"><div class="card-topline">Featured backend project</div><h3>Student Management System</h3><p>A Flask application for structured student-record management and role-specific workflows.</p><ul><li>Builds CRUD workflows with SQLite persistence and server-side validation</li><li>Implements authentication and role-based authorization for admin, teacher, and student roles</li><li>Protects routes and provides custom 404/500 handling with flash-message feedback</li><li>Uses Jinja templates and Bootstrap for clear, maintainable web interfaces</li></ul><div class="tag-list"><span>Python</span><span>Flask</span><span>SQLite</span><span>Authentication</span><span>Authorization</span><span>Jinja2</span></div><a class="button button-primary" href="https://github.com/bilalasghar-dev/flask-bc" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a></article></div>
+          <div class="col-12"><article class="project-card compact-project"><div><div class="card-topline">Professional portfolio</div><h3>Portfolio Website</h3><p>A responsive developer portfolio presenting backend skills, internship experience, selected projects, and the current ATS-friendly resume.</p></div><div class="tag-list"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></div><div class="card-actions"><a class="button button-secondary" href="https://bilalasghar-dev.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">↗</span></a><a class="button button-text" href="https://github.com/bilalasghar-dev/portfolio" target="_blank" rel="noopener noreferrer">GitHub source <span aria-hidden="true">↗</span></a></div></article></div>
         </div>
-
-        <div class="contact-footer">
-
-            <h4>
-
-                Usually responds within 24 hours
-
-            </h4>
-
-            <p>
-
-                Whether you have a job opportunity, freelance project,
-                collaboration idea or simply want to connect,
-                I'd be happy to hear from you.
-
-            </p>
-
-        </div>
-
+      </div>
     </section>
 
-
-    <!-- ===========================
-            Footer
-    ============================ -->
-
-    <footer class="footer">
-
-        <div class="container">
-
-            <div class="row gy-5">
-
-                <!-- Brand -->
-
-                <div class="col-lg-5">
-
-                    <h3>Bilal Asghar</h3>
-
-                    <p class="footer-text">
-
-                        Python Backend Developer passionate about building clean,
-                        scalable and maintainable backend applications using
-                        Python, Flask and modern web technologies.
-
-                    </p>
-
-                </div>
-
-                <!-- Quick Links -->
-
-                <div class="col-lg-3">
-
-                    <h5>Quick Links</h5>
-
-                    <ul class="footer-links">
-
-                        <li><a href="#home">Home</a></li>
-
-                        <li><a href="#about">About</a></li>
-
-                        <li><a href="#skills">Skills</a></li>
-
-                        <li><a href="#projects">Projects</a></li>
-
-                        <li><a href="#resume">Resume</a></li>
-
-                        <li><a href="#contact">Contact</a></li>
-
-                    </ul>
-
-                </div>
-
-                <!-- Social -->
-
-                <div class="col-lg-4">
-
-                    <h5>Connect</h5>
-
-                    <div class="footer-social">
-
-                        <a href="https://github.com/bilalasghar-dev"
-                        target="_blank">
-
-                            <i class="fab fa-github"></i>
-
-                        </a>
-
-                        <a href="https://linkedin.com/in/bilal-aidev"
-                        target="_blank">
-
-                            <i class="fab fa-linkedin"></i>
-
-                        </a>
-
-                        <a href="mailto:bilalasghar.dw@gmail.com">
-
-                            <i class="fas fa-envelope"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <hr>
-
-            <div class="footer-bottom">
-
-                <p>
-
-                    © <span id="current-year"></span>
-                    
-                    Bilal Asghar.
-                    
-                    Designed & Developed by Bilal Asghar using HTML, CSS, Bootstrap and JavaScript.
-
-                </p>
-
-            </div>
-
+    <section id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-panel">
+          <div><p class="eyebrow">Current resume</p><h2 id="resume-title">A concise view of my backend experience</h2><p>My resume summarizes Python backend skills, Flask projects, database work, and software-development internship experience.</p></div>
+          <div class="resume-actions"><a class="button button-primary" href="assets/resume/Bilal_Asghar_Python_Backend_Developer_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a><a class="button button-secondary" href="assets/resume/Bilal_Asghar_Python_Backend_Developer_Resume.pdf" download>Download PDF</a></div>
         </div>
+      </div>
+    </section>
 
-    </footer>
+    <section id="contact" class="section-muted" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect</h2><p>Available for junior Python backend roles, relevant trainee opportunities, and backend-focused freelance work.</p></div>
+        <div class="contact-grid">
+          <a href="mailto:bilalasghar.dw@gmail.com"><strong>Email</strong><span>bilalasghar.dw@gmail.com</span></a>
+          <a href="https://linkedin.com/in/bilalasghar-dev" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong><span>linkedin.com/in/bilalasghar-dev</span></a>
+          <a href="https://github.com/bilalasghar-dev" target="_blank" rel="noopener noreferrer"><strong>GitHub</strong><span>github.com/bilalasghar-dev</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-
-    <!-- Bootstrap JS -->
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JS -->
-
-    <script src="js/script.js"></script>
-
+  <footer class="site-footer"><div class="container"><div><strong>Bilal Asghar</strong><span>Python Backend Developer</span></div><p>© <span id="current-year"></span> Bilal Asghar</p></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
 </body>
-
 </html>

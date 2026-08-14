@@ -1,0 +1,5 @@
+/* Mobile-navigation fallback; keeps the menu usable if the CDN bundle is unavailable. */
+@media (max-width: 991.98px) {
+  .site-nav .navbar-collapse { display: none; }
+  .site-nav .navbar-collapse.show { display: block; }
+}

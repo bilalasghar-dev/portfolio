@@ -1,0 +1,11 @@
+/* Keeps the secondary portfolio project compact while using the full project row on larger screens. */
+@media (min-width: 992px) {
+  .compact-project {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) auto auto;
+    align-items: end;
+    gap: 1.5rem;
+  }
+  .compact-project .tag-list,
+  .compact-project .card-actions { margin: 0; }
+}
