@@ -1,27 +1,34 @@
-# Bilal Asghar | Python Backend Developer Portfolio
+# Bilal Asghar | Video Editor & Social Media Manager Portfolio
 
 Live site: [bilalasghar-dev.github.io/portfolio](https://bilalasghar-dev.github.io/portfolio/)
 
-A recruiter-focused personal portfolio for Bilal Asghar, a Python Backend Developer. It presents practical Flask and database-backed projects, software-development internship experience, technical skills, and the current ATS-friendly resume.
+A professional portfolio for Bilal Asghar, a Video Editor and Social Media Manager. It highlights 9:16 commercial ads, real estate property showcases, short-form social content, editing tools, and professional experience.
+
+## Focus areas
+
+- Short-form 9:16 Reels, TikTok, and YouTube Shorts
+- Real estate property showcases and commercial promotional ads
+- CapCut editing, beat-synced pacing, speed ramping, transitions, and motion tracking
+- Exposure balancing, color correction, audio mixing, and captions
+- Social media scheduling, platform formatting, and branding consistency
+- DaVinci Resolve color-grading training
 
 ## Tech stack
 
 - HTML5, CSS3, Bootstrap 5, and lightweight JavaScript
 - GitHub Pages for static hosting
 
-## Highlights
+## Portfolio samples
 
-- Clear Python Backend Developer positioning with Flask, REST API, SQLAlchemy, SQL, PostgreSQL, and SQLite experience
-- Featured Flask Blog Application and Student Management System projects with direct GitHub links
-- Dedicated Software Engineering Intern (Backend) experience section
-- Current resume view and download links
-- Responsive navigation and layouts for mobile through large desktop screens
-- Accessibility basics: semantic landmarks, keyboard focus states, skip link, descriptive links, accessible navigation, and reduced-motion support
-- SEO metadata, canonical URL, Open Graph tags, and Person structured data
+Three featured video-edit cards are included as placeholders. Replace each `href="#" ` on its **Watch Video** link in `index.html` with the corresponding YouTube or Google Drive share URL when the sample is ready.
+
+## Resume
+
+The old Python Backend Developer resume is intentionally no longer linked because it does not match the updated professional profile. Add the new Video Editor & Social Media Manager PDF and update the Resume section in `index.html` when it is ready.
 
 ## Run locally
 
-This is a static site. Clone the repository and open `index.html` in a browser, or serve the folder with any local static server.
+Open `index.html` in a browser, or serve the folder with any local static server.
 
 ## Project structure
 
@@ -36,4 +43,4 @@ This is a static site. Clone the repository and open `index.html` in a browser, 
 
 ## Deployment
 
-The site is compatible with GitHub Pages. Publish the repository’s default branch through GitHub Pages using the repository root as the deployment source.
+The site is compatible with GitHub Pages. Publish the repository's default branch through GitHub Pages using the repository root as the deployment source.
